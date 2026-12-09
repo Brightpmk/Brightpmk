@@ -28,7 +28,7 @@
 ### 🚀 Featured Projects
 
 **🛒 [Olist Agentic Analytics Platform](https://github.com/Brightpmk/olist-ecommerce-platform)**
-- E-commerce analytics platform integrating data pipelines, semantic caching, and an AI-powered SQL analytics agent.
+- E-commerce analytics platform integrating data pipelines and an AI-powered SQL analytics agent.
 
 **🏛️ [Fintech Real-Time Lakehouse](https://github.com/Brightpmk/fintech-realtime-lakehouse)**
 - Real-time streaming lakehouse built with Kafka, PyFlink, and Apache Iceberg, featuring data quality and privacy controls.
